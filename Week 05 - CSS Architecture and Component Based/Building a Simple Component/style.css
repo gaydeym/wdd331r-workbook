@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: helvetica, arial, san-serif;
+  background-color: #f5f5f5;
+  padding: 2rem;
+  color: #333;
+}
+
+.cart {
+  max-width: 320px;
+  margin: 0 auto;
+}
+.cart__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.cart__title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #6c757d;
+}
+.cart__badge {
+  background-color: #6c757d;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.cart__items {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+.cart__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #e9ecef;
+}
+.cart__item--promo {
+  background-color: #f8f9fa;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.cart__item--promo .cart__item-name,
+.cart__item--promo .cart__item-description,
+.cart__item--promo .cart__item-price {
+  color: #28a745;
+}
+.cart__item-info {
+  flex: 1;
+}
+.cart__item-name {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+.cart__item-description {
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+.cart__item-price {
+  font-size: 1rem;
+  margin-left: 1rem;
+}
+.cart__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: none;
+}
+.cart__total-label {
+  font-weight: 600;
+}
+.cart__total-price {
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+.cart__form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+  padding: 1rem;
+}
+.cart__input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.625rem 0.875rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+.cart__input::placeholder {
+  color: #adb5bd;
+}
+.cart__button {
+  padding: 0.625rem 1rem;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/*# sourceMappingURL=style.css.map */

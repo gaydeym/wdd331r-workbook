@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap");
+
+$serif-font: "Lora", serif;
+$sans-font: Helvetica, Arial, sans-serif;
+$border-color: #d0d0d0;
+$text-color: #333;
+$link-color: #666;
+$hover-color: #00ddff;
+$active-color: #deb887;
+
+@mixin flex-row($justify: right, $align: center, $gap: 1rem) {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+    gap: $gap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    > div {
+        font-family: $sans-font;
+        color: $text-color;
+        margin: 0 auto;
+        padding: 0;
+        max-width: 960px;
+        box-sizing: border-box;
+    }
+}
+
+header {
+    text-align: center;
+
+    h1 {
+        font-size: 4rem;
+
+        a,
+        a:visited,
+        a:hover,
+        a:active {
+            color: $text-color;
+        }
+    }
+
+    nav {
+        ul {
+            list-style: none;
+            margin: 0.5rem;
+            padding: 0;
+            @include flex-row;
+            text-transform: uppercase;
+        }
+    }
+}
+
+main {
+    margin-top: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: $serif-font;
+}
+
+nav {
+    border-top: 1px solid $border-color;
+    border-bottom: 1px solid $border-color;
+}
+
+article {
+    border-bottom: 1px solid $border-color;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+.post-date {
+    text-transform: uppercase;
+    padding: 0 0.5rem;
+    text-align: right;
+}
+
+.post-content {
+    border-left: 1px solid $border-color;
+    padding: 0 0.5rem;
+
+    figure {
+        text-align: center;
+    }
+
+    p a {
+        font-family: $sans-font;
+    }
+}
+
+a,
+a:visited {
+    color: $link-color;
+    text-decoration: none;
+    font-family: $serif-font;
+}
+
+a:hover {
+    color: $hover-color;
+    text-decoration: none;
+}
+
+a:active {
+    color: $active-color;
+}
+
+a.active {
+    color: $active-color;
+}
+
+@media (max-width: 700px) {
+    header nav ul {
+        display: block;
+
+        li {
+            margin: 0.5rem 0;
+        }
+    }
+
+    body > div {
+        padding: 0 0.5rem;
+    }
+
+    article {
+        display: block;
+    }
+
+    .post-content {
+        border-left: none;
+
+        figure img {
+            max-width: 100%;
+        }
+    }
+}

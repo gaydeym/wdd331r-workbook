@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <p>For example, say your developers have come up with the perfect amortization program and you want to install it on the workgroup server for other systems to remotely mount and use. Because this is a third-party or custom application, the logical place for it is in <code class="mono">/usr/local/appname</code>, possibly with a link to the program binary in the <code class="mono">/usr/local/bin</code> directory (because that's in the path).</p>
+
+    <div class="alert">
+        <div class="alert-icon">
+            <div class="circle-outer">
+                <span class="exam-letter exam-one">E</span>
+                <span class="exam-letter exam-one">X</span>
+                <span class="exam-letter exam-one">A</span>
+                <span class="exam-letter exam-one">M</span>
+                <span class="exam-letter exam-one">•</span>
+                <span class="exam-letter exam-two">E</span>
+                <span class="exam-letter exam-two">X</span>
+                <span class="exam-letter exam-two">A</span>
+                <span class="exam-letter exam-two">M</span>
+                <span class="exam-letter exam-two">•</span>
+                <span class="exam-letter exam-three">E</span>
+                <span class="exam-letter exam-three">X</span>
+                <span class="exam-letter exam-three">A</span>
+                <span class="exam-letter exam-three">M</span>
+                <span class="exam-letter exam-three">•</span>
+                <span class="exam-letter exam-four">E</span>
+                <span class="exam-letter exam-four">X</span>
+                <span class="exam-letter exam-four">A</span>
+                <span class="exam-letter exam-four">M</span>
+                <span class="exam-letter exam-four">•</span>
+                <div class="circle-inner">
+                    <div class="alert-text">
+                        <span class="alert-letter alert-letter-small">A</span><span class="alert-letter alert-letter-medium">L</span><span class="alert-letter alert-letter-large">E</span><span class="alert-letter alert-letter-medium">R</span><span class="alert-letter alert-letter-small">T</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p>If given a choice between putting the software package <code class="mono">BIGPROG</code> in the <code class="mono">/usr/local/bigprog</code> section and the <code class="mono">/opt/bigprog</code> section, it's hard to choose. Read any relevant exam question closely--the main difference being that the <code class="mono">/opt</code> section is not considered to be sharable, whereas the <code class="mono">/usr</code> section is often shared and mounted by client systems.</p>
+    </div>
+
+    <h2>File Management Commands</h2>
+    <p>A major section of the 101 exam is dedicated to how to run commands properly with the right options and arguments. As a good sysadmin, you'll be expected to know how to create, delete, edit, set permissions on, display, move, copy, and determine the type of files and programs.</p>
+
+    <div class="alert">
+        <div class="alert-icon">
+            <div class="circle-outer">
+                <span class="exam-letter exam-one">E</span>
+                <span class="exam-letter exam-one">X</span>
+                <span class="exam-letter exam-one">A</span>
+                <span class="exam-letter exam-one">M</span>
+                <span class="exam-letter exam-one">•</span>
+                <span class="exam-letter exam-two">E</span>
+                <span class="exam-letter exam-two">X</span>
+                <span class="exam-letter exam-two">A</span>
+                <span class="exam-letter exam-two">M</span>
+                <span class="exam-letter exam-two">•</span>
+                <span class="exam-letter exam-three">E</span>
+                <span class="exam-letter exam-three">X</span>
+                <span class="exam-letter exam-three">A</span>
+                <span class="exam-letter exam-three">M</span>
+                <span class="exam-letter exam-three">•</span>
+                <span class="exam-letter exam-four">E</span>
+                <span class="exam-letter exam-four">X</span>
+                <span class="exam-letter exam-four">A</span>
+                <span class="exam-letter exam-four">M</span>
+                <span class="exam-letter exam-four">•</span>
+                <div class="circle-inner">
+                    <div class="alert-text">
+                        <span class="alert-letter alert-letter-small">A</span><span class="alert-letter alert-letter-medium">L</span><span class="alert-letter alert-letter-large">E</span><span class="alert-letter alert-letter-medium">R</span><span class="alert-letter alert-letter-small">T</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p>You must be able to pick proper and working commands out of lists of possibilities, type in appropriate strings in fill-in-the-blank boxes, and in general show that you've run the programs and utilities in question.</p>
+    </div>
+
+    <h2>Tips for working with Linux files</h2>
+    <p>Because most users and sysadmins come from a Windows or other OS background, a quick set of recommendations for the less-experienced can be of help here:</p>
+
+    <ul class="tips-list">
+        <li><strong>Hidden files aren't really hidden</strong>--They just begin with a <code class="mono">.</code>, such as the <code class="mono">.bashrc</code> and <code class="mono">.bash_profile</code> files. These are not viewable by normal users with conventional commands and switches and aren't deleted by commands such as <code class="mono">rm -f *.*</code>.</li>
+        <li><strong>Filenames can contain multiple periods or no period characters</strong>--The filenames <code class="mono">this.is.a.long.file</code> and <code class="mono">thisisalongfile</code> are perfectly reasonable and possible.</li>
+        <li><strong>Spaces in filenames look nice, but are a pain to type</strong>--Use an <code class="mono">_</code> or a <code class="mono">-</code> instead of spaces because it's neater and easier than prefixing all spaces with a <code class="mono">\</code>. (To display a space in a filename, the system shows a space prefixes with a backslash.)</li>
+    </ul>
+</body>
+
+</html>

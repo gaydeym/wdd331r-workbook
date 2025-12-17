@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building a Simple Component</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="cart">
+    <div class="cart__header">
+      <h1 class="cart__title">Your cart</h1>
+      <span class="cart__badge">3</span>
+    </div>
+
+    <div class="cart__items">
+      <div class="cart__item">
+        <div class="cart__item-info">
+          <h2 class="cart__item-name">Product name</h2>
+          <p class="cart__item-description">Brief description</p>
+        </div>
+        <span class="cart__item-price">$12</span>
+      </div>
+
+      <div class="cart__item">
+        <div class="cart__item-info">
+          <h2 class="cart__item-name">Second product</h2>
+          <p class="cart__item-description">Brief description</p>
+        </div>
+        <span class="cart__item-price">$8</span>
+      </div>
+
+      <div class="cart__item">
+        <div class="cart__item-info">
+          <h2 class="cart__item-name">Third item</h2>
+          <p class="cart__item-description">Brief description</p>
+        </div>
+        <span class="cart__item-price">$5</span>
+      </div>
+
+      <div class="cart__item cart__item--promo">
+        <div class="cart__item-info">
+          <h2 class="cart__item-name">Promo code</h2>
+          <p class="cart__item-description">EXAMPLECODE</p>
+        </div>
+        <span class="cart__item-price">-$5</span>
+      </div>
+
+      <div class="cart__total">
+        <span class="cart__total-label">Total (USD)</span>
+        <span class="cart__total-price">$20</span>
+      </div>
+    </div>
+
+    <form class="cart__form">
+      <input type="text" class="cart__input" placeholder="Promo code">
+      <button type="submit" class="cart__button">Redeem</button>
+    </form>
+  </div>
+</body>
+
+</html>

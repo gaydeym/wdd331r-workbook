@@ -1,0 +1,60 @@
+$base-w: 200px;
+$ratio: 1.4;
+$base-h: $base-w * $ratio;
+$c-dark: #0f172a;
+$c-steel: #94a3b8;
+$c-gold: #d4af37;
+$c-accent: #3b82f6;
+
+body {
+    background-color: #000;
+    color: $c-steel;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.table-top {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card-container {
+    text-align: center;
+    p {
+        margin-bottom: 15px;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-weight: bold;
+    }
+}
+
+.svg-card {
+    width: $base-w;
+    height: $base-h;
+    filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+    transition: transform 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    .card-base {
+        fill: $c-dark;
+        stroke: $c-steel;
+        stroke-width: 4;
+    }
+}
+
+.card-masculine {
+    .compass-style {
+        fill: $c-dark;
+        stroke: $c-gold;
+        stroke-width: 2;
+        stroke-miterlimit: 10;
+    }
+}

@@ -1,0 +1,50 @@
+body {
+  background-color: #000;
+  color: #94a3b8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.table-top {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card-container {
+  text-align: center;
+}
+.card-container p {
+  margin-bottom: 15px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.svg-card {
+  width: 200px;
+  height: 280px;
+  filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+  transition: transform 0.3s ease;
+}
+.svg-card:hover {
+  transform: translateY(-5px);
+}
+.svg-card .card-base {
+  fill: #0f172a;
+  stroke: #94a3b8;
+  stroke-width: 4;
+}
+
+.card-masculine .compass-style {
+  fill: #0f172a;
+  stroke: #d4af37;
+  stroke-width: 2;
+  stroke-miterlimit: 10;
+}
+
+/*# sourceMappingURL=style.css.map */

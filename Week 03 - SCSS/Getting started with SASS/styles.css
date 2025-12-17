@@ -1,0 +1,60 @@
+body {
+  background-color: darkred;
+}
+
+#contactform {
+  background-color: white;
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+#contactform label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+#contactform input,
+#contactform textarea {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  width: 100%;
+  box-sizing: border-box;
+  display: block;
+}
+@media (min-width: 31em) {
+  #contactform {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  #contactform label {
+    display: inline-block;
+    width: 30%;
+    margin-bottom: 0;
+    text-align: right;
+    padding-right: 0.5rem;
+    vertical-align: top;
+  }
+  #contactform input,
+  #contactform textarea {
+    display: inline-block;
+    width: 70%;
+    vertical-align: top;
+  }
+}
+@media (min-width: 60em) {
+  #contactform {
+    width: 70%;
+    max-width: 900px;
+  }
+  #contactform label {
+    width: 25%;
+    padding-right: 1rem;
+  }
+  #contactform input,
+  #contactform textarea {
+    width: 75%;
+  }
+}
+
+/*# sourceMappingURL=styles.css.map */

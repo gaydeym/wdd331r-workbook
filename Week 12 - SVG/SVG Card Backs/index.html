@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Cards Backs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="table-top">
+        <div class="card-container">
+            <p>CARD 1</p>
+            <svg class="svg-card card-masculine" viewBox="0 0 200 280">
+                <defs>
+                    <polygon id="spike-shape" points="0,0 12,-35 0,-85 -12,-35" />
+
+                    <g id="compass-group">
+                        <use href="#spike-shape" />
+                        <use href="#spike-shape" transform="rotate(90)" />
+                        <use href="#spike-shape" transform="rotate(180)" />
+                        <use href="#spike-shape" transform="rotate(270)" />
+
+                        <use href="#spike-shape" transform="rotate(45) scale(0.7)" />
+                        <use href="#spike-shape" transform="rotate(135) scale(0.7)" />
+                        <use href="#spike-shape" transform="rotate(225) scale(0.7)" />
+                        <use href="#spike-shape" transform="rotate(315) scale(0.7)" />
+                    </g>
+                </defs>
+
+                <rect class="card-base" x="0" y="0" width="200" height="280" rx="10" />
+
+                <rect x="15" y="15" width="170" height="250" rx="5" fill="none" stroke="#3b82f6" stroke-width="1"
+                    opacity="0.3" />
+
+                <g transform="translate(100, 140)">
+                    <use href="#compass-group" class="compass-style" />
+
+                    <polygon points="0,-15 13,-7.5 13,7.5 0,15 -13,7.5 -13,-7.5" fill="#1a2634" stroke="#d4af37"
+                        stroke-width="3" />
+                </g>
+            </svg>
+        </div>
+
+        <div class="card-container">
+            <p>CARD 2</p>
+            <svg class="svg-card" viewBox="0 0 200 280">
+                <defs>
+                    <pattern id="diagonal-lines" patternUnits="userSpaceOnUse" width="10" height="10"
+                        patternTransform="rotate(45)">
+                        <line x1="0" y1="0" x2="0" y2="10" stroke="#3e4c59" stroke-width="2" />
+                    </pattern>
+                    <symbol id="spade-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M12,2 C9,2 2,8 2,13 C2,17 5,21 11,21 L11,23 L13,23 L13,21 C19,21 22,17 22,13 C22,8 15,2 12,2 Z" />
+                    </symbol>
+                </defs>
+                <rect class="card-base" x="0" y="0" width="200" height="280" rx="15" />
+                <rect x="15" y="15" width="170" height="250" rx="10" fill="url(#diagonal-lines)" stroke="#d4af37"
+                    stroke-width="2" />
+                <circle cx="100" cy="140" r="50" fill="#1a2634" stroke="#d4af37" stroke-width="2" />
+                <use href="#spade-icon" x="70" y="110" width="60" height="60" fill="#d4af37" />
+            </svg>
+        </div>
+    </div>
+</body>
+
+</html>

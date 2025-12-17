@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #01252f;
+}
+
+.container {
+    height: 25vmin;
+    width: 25vmin;
+    background-color: teal;
+}
+
+
+/* ANIMATION 1 */
+
+.container-one {
+    padding: 1vmin;
+}
+
+.orbiting-circle {
+    height: 25%;
+    width: 25%;
+    background-color: darkred;
+    border-radius: 50%;
+    animation: orbit 3s linear infinite;
+}
+
+@keyframes orbit {
+    0% { transform: translate(0, 0); }
+    5% { transform: translate(0, 0); }
+    25% { transform: translate(300%, 0%); }
+    30% { transform: translate(300%, 0%); }
+    50% { transform: translate(300%, 300%); }
+    55% { transform: translate(300%, 300%); }
+    75% { transform: translate(0%, 300%); }
+    80% { transform: translate(0%, 300%); }
+    100% { transform: translate(0, 0); }
+}
+
+
+/* ANIMATION 2 */
+
+.container-two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.morphing-circle {
+    height: 25%;
+    width: 25%;
+    background-color: darkred;
+    border-radius: 50%;
+    animation: morphing-circle-square 3s linear infinite;
+}
+
+@keyframes morphing-circle-square {
+    0% { 
+        border-radius: 50%; 
+    }
+    25% { 
+        border-radius: 50%;
+        background-color: darkred;
+    }
+    50% { 
+        border-radius: 0%;
+        background-color: white;
+        transform: rotate(0deg);
+    }
+    75% { 
+        border-radius: 0%;
+        background-color: white;
+        transform: rotate(90deg);
+    }
+    100% { 
+        border-radius: 50%;
+        background-color: darkred;
+        transform: rotate(90deg);
+    }
+}
+
+
+/* ANIMATION 3 */
+
+.container-three {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.semi-circle {
+    width: calc(25% / 2);
+    height: 25%;
+    background: darkred;
+}
+
+.left-half {
+    border-bottom-left-radius: 35px;
+    border-top-left-radius: 35px;
+    animation: moveleft 3s ease infinite;
+}
+
+.right-half {
+    border-bottom-right-radius: 35px;
+    border-top-right-radius: 35px;
+    animation: moveright 3s ease infinite;
+}
+
+@keyframes moveleft {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(0); }
+    50% { transform: translateX(-10px); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(0); }
+}
+
+@keyframes moveright {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(0); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(10px); }
+    100% { transform: translateX(0); }
+}
+
+
+/* ANIMATION 4: BEATING CIRCLE */
+
+.container-four {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.beating-circle {
+    height: 25%;
+    width: 25%;
+    background-color: darkred;
+    border-radius: 50%;
+    animation: beat 1.5s ease-in-out infinite;
+}
+
+@keyframes beat {
+    0% { transform: scale(1); }
+    10% { transform: scale(1.2); }
+    20% { transform: scale(1); }
+    30% { transform: scale(1.2); }
+    40% { transform: scale(1); }
+    100% { transform: scale(1); }
+}

@@ -1,0 +1,241 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..800,0..1,0..1,0..1&display=swap");
+.circle-outer {
+  position: relative;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #dcdcdc 40%, #bcbcbc 100%);
+  box-shadow: inset 0 2px 3px rgba(255, 255, 255, 0.7), 0 3px 6px rgba(0, 0, 0, 0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Recursive, sans-serif;
+}
+
+.exam-letter {
+  position: absolute;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: rgba(0, 0, 0, 0.25);
+  text-transform: uppercase;
+}
+
+/* EXAM letters */
+.exam-one:nth-child(1) {
+  transform: rotate(-36deg) translateY(-2.3rem);
+}
+
+.exam-one:nth-child(2) {
+  transform: rotate(-18deg) translateY(-2.3rem);
+}
+
+.exam-one:nth-child(3) {
+  transform: rotate(0deg) translateY(-2.3rem);
+}
+
+.exam-one:nth-child(4) {
+  transform: rotate(18deg) translateY(-2.3rem);
+}
+
+.exam-one:nth-child(5) {
+  transform: rotate(36deg) translateY(-2.5rem);
+}
+
+.exam-two:nth-child(6) {
+  transform: rotate(54deg) translateY(-2.3rem);
+}
+
+.exam-two:nth-child(7) {
+  transform: rotate(72deg) translateY(-2.3rem);
+}
+
+.exam-two:nth-child(8) {
+  transform: rotate(90deg) translateY(-2.3rem);
+}
+
+.exam-two:nth-child(9) {
+  transform: rotate(108deg) translateY(-2.3rem);
+}
+
+.exam-two:nth-child(10) {
+  transform: rotate(126deg) translateY(-2.5rem);
+}
+
+.exam-three:nth-child(11) {
+  transform: rotate(144deg) translateY(-2.3rem);
+}
+
+.exam-three:nth-child(12) {
+  transform: rotate(162deg) translateY(-2.3rem);
+}
+
+.exam-three:nth-child(13) {
+  transform: rotate(180deg) translateY(-2.3rem);
+}
+
+.exam-three:nth-child(14) {
+  transform: rotate(198deg) translateY(-2.3rem);
+}
+
+.exam-three:nth-child(15) {
+  transform: rotate(216deg) translateY(-2.5rem);
+}
+
+.exam-four:nth-child(16) {
+  transform: rotate(234deg) translateY(-2.3rem);
+}
+
+.exam-four:nth-child(17) {
+  transform: rotate(252deg) translateY(-2.3rem);
+}
+
+.exam-four:nth-child(18) {
+  transform: rotate(270deg) translateY(-2.3rem);
+}
+
+.exam-four:nth-child(19) {
+  transform: rotate(288deg) translateY(-2.3rem);
+}
+
+.exam-four:nth-child(20) {
+  transform: rotate(306deg) translateY(-2.5rem);
+}
+
+.circle-inner {
+  position: relative;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #f0f0f0 40%, #d0d0d0 100%);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25), 0 1px 3px rgba(255, 255, 255, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+.alert-text {
+  display: flex;
+  align-items: center;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #000;
+  letter-spacing: -0.05rem;
+}
+
+.alert-letter {
+  display: inline-block;
+  text-align: center;
+}
+
+.alert-letter-small {
+  transform: scaleY(2.2);
+}
+
+.alert-letter-medium {
+  transform: scaleY(2.4);
+}
+
+.alert-letter-large {
+  transform: scaleY(2.6);
+}
+
+:root {
+  --mono: "MONO" 0;
+  --casl: "CASL" 0.5;
+  --wght: 400;
+  --slnt: 0deg;
+  --crsv: "CRSV" 0.5;
+}
+
+* {
+  font-weight: var(--wght);
+  font-style: oblique var(--slnt);
+  font-variation-settings: var(--mono), var(--casl), var(--crsv);
+}
+
+html {
+  font-size: 20px;
+}
+
+body {
+  color: #333;
+  font-family: Recursive, sans-serif;
+  max-width: 66ch;
+  margin: 3.375rem auto;
+}
+
+h2 {
+  font-size: 2.25rem;
+  --wght: 800;
+  --casl: "CASL" 0;
+  margin-top: 3.375rem;
+  margin-bottom: 1rem;
+}
+
+p,
+ul li {
+  line-height: 1.5;
+  max-width: 66ch;
+  text-align: justify;
+}
+
+p {
+  margin: 0 0 1.5rem 0;
+}
+
+strong {
+  --wght: 700;
+}
+
+.mono {
+  --mono: "MONO" 1;
+  background-color: #f0f0f0;
+  padding: 0.1em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.alert {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 2.25rem 0;
+  background-color: #f7f7f7;
+  border-left: 5px solid #ccc;
+  padding: 1.5rem;
+}
+.alert p {
+  margin: 0;
+  text-align: justify;
+}
+
+.alert-icon {
+  flex: 0 0 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tips-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.tips-list li {
+  padding-left: 2.25rem;
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+.tips-list li::before {
+  content: "►";
+  position: absolute;
+  left: 0;
+  color: #555;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,153 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+    padding: 2rem;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.demo-section {
+    margin-bottom: 3rem;
+}
+
+.demo-label {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    font-style: italic;
+    color: #6b7280;
+}
+
+/* Block: summary */
+.summary {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    max-width: 350px;
+}
+
+/* Modifier: summary--small (vertical layout) */
+.summary--small {
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Modifier: summary--large (horizontal layout) */
+.summary--large {
+    display: flex;
+    flex-direction: row;
+}
+
+/* Element: summary__img */
+.summary__img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.summary--small .summary__img {
+    height: 240px;
+}
+
+.summary--large .summary__img {
+    width: 50%;
+    height: auto;
+    min-height: 300px;
+    order: 2;
+}
+
+/* Element: summary__body */
+.summary__body {
+    padding: 1.5rem;
+}
+
+.summary--large .summary__body {
+    width: 50%;
+    padding: 2rem;
+    order: 1;
+}
+
+/* Element: summary__tags */
+.summary__tags {
+    color: #2563eb;
+    font-weight: 600;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Element: summary__title */
+.summary__title {
+    color: #000000;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.summary--large .summary__title {
+    font-size: 1.875rem;
+}
+
+/* Element: summary__date */
+.summary__date {
+    color: #9ca3af;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Element: summary__para */
+.summary__para {
+    color: #374151;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+/* Element: summary__link */
+.summary__link {
+    margin-top: 0.5rem;
+}
+
+.summary__link a {
+    color: #2563eb;
+    font-weight: 500;
+    text-decoration: none;
+    transition: text-decoration 0.2s;
+}
+
+.summary__link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive layout using flexbox and order property */
+@media screen and (min-width: 440px) {
+    .summary {
+        display: flex;
+        max-width: 500px;
+    }
+
+    .summary__img {
+        width: 40%;
+        height: auto;
+        order: 2;
+    }
+
+    .summary__body {
+        width: 60%;
+        order: 1;
+    }
+}
